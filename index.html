@@ -162,6 +162,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
 html[data-lang="zh"] .interests { font-style: normal; font-size: 21px; line-height: 1.7; }
 
 /* publication */
+.pub + .pub { margin-top: 48px; }
 .pub-venue { margin: 0 0 12px; font: 13px/1.5 var(--mono); color: var(--muted); }
 .pub-title { font: var(--head-weight) 30px/1.2 var(--display); letter-spacing: var(--head-track); text-wrap: balance; }
 .pub-title a { color: var(--ink); text-decoration-color: transparent; }
@@ -309,11 +310,11 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
     <h2><span class="en">Research</span><span class="zh">研究</span></h2>
     <div class="body reveal">
       <div class="en prose">
-        <p>So far I have worked on safety evaluation for multimodal models. I am a co-first author of MUSE, a platform that records every turn of an interaction, so that researchers can go back and see what happened. The paper appeared at EMNLP 2026.</p>
+        <p>So far I have worked on safety evaluation for multimodal models. I am a co-first author of MUSE, a platform that records every turn of an interaction, so that researchers can go back and see what happened. The paper appeared at EMNLP 2026. My second paper, accepted at ICLR 2027, scores every check on a model’s output in each round of revision but shows the model only some of them. Models fix the defects they are shown far more often than the ones they are not.</p>
         <p>In the long term, I want to build a personal assistant that works across devices, a little like JARVIS. A central agent coordinates small agents on your watch, phone and computer, and they share conversation memory and task progress. When you move to another device, you keep talking to the same assistant, and it continues the same task.</p>
       </div>
       <div class="zh prose">
-        <p>到目前为止，我主要做多模态模型的安全评测。我是 MUSE 的共同第一作者。这个平台保存一次交互里每一轮的记录，让研究者可以回看到底发生了什么。论文发表在 EMNLP 2026。</p>
+        <p>到目前为止，我主要做多模态模型的安全评测。我是 MUSE 的共同第一作者。这个平台保存一次交互里每一轮的记录，让研究者可以回看到底发生了什么。论文发表在 EMNLP 2026。我的第二篇论文被 ICLR 2027 录用：模型每修改一轮输出，我都给全部检查项打分，但只把其中一部分给模型看。结果是，模型修好“看得到的缺陷”远多于看不到的。</p>
         <p>长期来看，我想做一个能跨设备工作的个人助手，有点像 JARVIS：由一个中央 agent 协调手表、手机和电脑上的小 agent，它们共享对话记忆和任务进度。换一台设备，你仍然可以和同一个助手接着说、接着做。</p>
       </div>
       <ul class="interests en" aria-label="Research interests">
@@ -328,6 +329,14 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
   <section class="section" id="publications">
     <h2><span class="en">Publications</span><span class="zh">论文</span></h2>
     <div class="body reveal">
+      <article class="pub">
+        <p class="pub-venue">
+          <span class="en">ICLR 2027 · Accepted</span>
+          <span class="zh">ICLR 2027 · 已录用</span>
+        </p>
+        <h3 class="pub-title">What You Don’t Check, Models Don’t Fix: False Completion under Partial Verification</h3>
+        <p class="pub-authors"><strong>Zhongxi Wang</strong>, Yueqian Lin, Yiran Chen, Hai “Helen” Li</p>
+      </article>
       <article class="pub">
         <p class="pub-venue">
           <span class="en">EMNLP 2026 · System Demonstrations · Budapest · pp. 178–188</span>
@@ -417,8 +426,8 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
         <div class="what">
           <span class="org en"><strong>Duke University</strong>, Pratt School of Engineering</span>
           <span class="org zh"><strong>杜克大学</strong> Pratt 工程学院</span>
-          <p class="en">Master of Engineering (MEng), Electrical and Computer Engineering · GPA&nbsp;3.71/4.0</p>
-          <p class="zh">电子与计算机工程，工程硕士（MEng）· GPA&nbsp;3.71/4.0</p>
+          <p class="en">Master of Engineering (MEng), Electrical and Computer Engineering · GPA&nbsp;3.70/4.0</p>
+          <p class="zh">电子与计算机工程，工程硕士（MEng）· GPA&nbsp;3.70/4.0</p>
         </div>
       </div>
       <div class="item">
@@ -527,8 +536,8 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
 
   <footer>
     <span>© 2026 Zhongxi Wang</span>
-    <span class="en">Last updated November 2026</span>
-    <span class="zh">最后更新于 2026 年 11 月</span>
+    <span class="en">Last updated December 2026</span>
+    <span class="zh">最后更新于 2026 年 12 月</span>
   </footer>
 </div>
 
